@@ -17,6 +17,7 @@
 ![Логотип проекта](https://via.placeholder.com/300x100?text=WinPizzaHub)
 
 Ссылка на профиль в Gitea: [Мой профиль](http://10.207.106.12:3000/ВАШ_ЛОГИН)
-
+dasdasdasdasdasdas
 **Номер группы:** Группа XX  
 **ФИО:** Иванов Иван Иванов
+ass
